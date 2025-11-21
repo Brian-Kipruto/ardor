@@ -1,0 +1,44 @@
+{
+  "redirects": [
+    {
+      "source": "/Zest%C3%A9%20Refresh.html",
+      "destination": "/zeste.html",
+      "permanent": true
+    },
+    {
+      "source": "/Zesté Refresh.html",
+      "destination": "/zeste.html",
+      "permanent": true
+    },
+    {
+      "source": "/Plain%20Kombucha.html",
+      "destination": "/plain.html",
+      "permanent": true
+    },
+    {
+      "source": "/Plain Kombucha.html",
+      "destination": "/plain.html",
+      "permanent": true
+    },
+    {
+      "source": "/Ginger%20Kombucha.html",
+      "destination": "/ginger.html",
+      "permanent": true
+    },
+    {
+      "source": "/Ginger Kombucha.html",
+      "destination": "/ginger.html",
+      "permanent": true
+    },
+    {
+      "source": "/Hibiscus%20Kombucha.html",
+      "destination": "/hibiscus.html",
+      "permanent": true
+    },
+    {
+      "source": "/Hibiscus Kombucha.html",
+      "destination": "/hibiscus.html",
+      "permanent": true
+    }
+  ]
+}
